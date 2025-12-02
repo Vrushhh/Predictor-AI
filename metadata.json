@@ -1,0 +1,5 @@
+{
+  "name": "PitchPerfect AI",
+  "description": "A minimalist, deep-dive football analysis tool powered by Gemini. Predicts match outcomes, analyzes team form, and provides data-driven insights using real-time search data.",
+  "requestFramePermissions": []
+}
